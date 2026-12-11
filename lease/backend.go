@@ -25,8 +25,8 @@ import (
 	"sync"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
-	objectstore "github.com/justusschock/object-storage"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	objectstore "github.com/justusperillieux/object-storage"
 )
 
 const (

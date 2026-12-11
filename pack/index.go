@@ -19,7 +19,7 @@ import (
 	"fmt"
 	"math"
 
-	"github.com/justusschock/object-storage/cas"
+	"github.com/justusperillieux/object-storage/cas"
 )
 
 const (

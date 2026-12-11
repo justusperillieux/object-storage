@@ -14,9 +14,9 @@ import (
 	"sort"
 	"strings"
 
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/cas"
-	multipartupload "github.com/justusschock/object-storage/multipart"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/cas"
+	multipartupload "github.com/justusperillieux/object-storage/multipart"
 )
 
 // Metadata is sufficient to reopen one immutable pack.

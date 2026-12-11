@@ -15,8 +15,8 @@ import (
 	"strings"
 	"unicode/utf8"
 
-	lifecyclehandoff "github.com/justusschock/lifecycle/handoff"
-	objectstore "github.com/justusschock/object-storage"
+	lifecyclehandoff "github.com/justusperillieux/lifecycle/handoff"
+	objectstore "github.com/justusperillieux/object-storage"
 )
 
 const envelopeFormat = "go-object-storage/handoff/v1"

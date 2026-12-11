@@ -9,8 +9,8 @@ import (
 	"io"
 	"sort"
 
-	concurrency "github.com/justusschock/concurrency"
-	objectstore "github.com/justusschock/object-storage"
+	concurrency "github.com/justusperillieux/concurrency"
+	objectstore "github.com/justusperillieux/object-storage"
 )
 
 const (

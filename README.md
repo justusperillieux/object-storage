@@ -33,17 +33,17 @@ want the same behaviour, and the same tests, on every backend.
 ## Installation
 
 ```bash
-go get github.com/justusschock/object-storage@latest
+go get github.com/justusperillieux/object-storage@latest
 ```
 
 Each remote backend is a nested module, so you add only the SDK you use:
 
 ```bash
-go get github.com/justusschock/object-storage/backend/s3@latest    # AWS SDK v2, S3-compatible stores
-go get github.com/justusschock/object-storage/backend/gcs@latest   # Google Cloud Storage
-go get github.com/justusschock/object-storage/backend/azure@latest # Azure Blob Storage
-go get github.com/justusschock/object-storage/backend/sftp@latest  # SFTP over SSH
-go get github.com/justusschock/object-storage/backend/http@latest  # read-only HTTP(S)
+go get github.com/justusperillieux/object-storage/backend/s3@latest    # AWS SDK v2, S3-compatible stores
+go get github.com/justusperillieux/object-storage/backend/gcs@latest   # Google Cloud Storage
+go get github.com/justusperillieux/object-storage/backend/azure@latest # Azure Blob Storage
+go get github.com/justusperillieux/object-storage/backend/sftp@latest  # SFTP over SSH
+go get github.com/justusperillieux/object-storage/backend/http@latest  # read-only HTTP(S)
 ```
 
 Requires Go 1.25 or newer (the tests use `testing/synctest`).
@@ -65,8 +65,8 @@ import (
 	"fmt"
 	"io"
 
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/memory"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/memory"
 )
 
 func main() {
@@ -115,11 +115,11 @@ import (
 	"github.com/Azure/azure-sdk-for-go/sdk/storage/azblob"
 	pkgsftp "github.com/pkg/sftp"
 
-	objectstore "github.com/justusschock/object-storage"
-	azureadapter "github.com/justusschock/object-storage/backend/azure"
-	gcsadapter "github.com/justusschock/object-storage/backend/gcs"
-	httpstore "github.com/justusschock/object-storage/backend/http"
-	sftpadapter "github.com/justusschock/object-storage/backend/sftp"
+	objectstore "github.com/justusperillieux/object-storage"
+	azureadapter "github.com/justusperillieux/object-storage/backend/azure"
+	gcsadapter "github.com/justusperillieux/object-storage/backend/gcs"
+	httpstore "github.com/justusperillieux/object-storage/backend/http"
+	sftpadapter "github.com/justusperillieux/object-storage/backend/sftp"
 )
 
 func newStores(gcsClient *storage.Client, azureClient *azblob.Client, sftpClient *pkgsftp.Client, token string) ([]objectstore.Store, error) {
@@ -240,7 +240,7 @@ AWS provider chain).
 
 ## Documentation
 
-- API reference: [pkg.go.dev/github.com/justusschock/object-storage](https://pkg.go.dev/github.com/justusschock/object-storage)
+- API reference: [pkg.go.dev/github.com/justusperillieux/object-storage](https://pkg.go.dev/github.com/justusperillieux/object-storage)
   and the nested modules under `backend/`.
 - Requirements and design decisions: [docs/](docs/README.md) — the PRD and
   the ADRs on the store contract, module layout, dependencies, errors,

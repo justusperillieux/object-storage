@@ -12,10 +12,10 @@ import (
 	"testing"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
-	coordinationmemory "github.com/justusschock/distributed-coordination/memory"
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/memory"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	coordinationmemory "github.com/justusperillieux/distributed-coordination/memory"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/memory"
 )
 
 func TestDigestRoundTrip(t *testing.T) {

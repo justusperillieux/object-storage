@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"os"
 
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/fs"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/fs"
 )
 
 func ExampleNew() {

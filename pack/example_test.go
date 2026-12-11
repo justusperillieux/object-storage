@@ -8,9 +8,9 @@ import (
 	"os"
 	"strings"
 
-	"github.com/justusschock/object-storage/backend/memory"
-	"github.com/justusschock/object-storage/cas"
-	"github.com/justusschock/object-storage/pack"
+	"github.com/justusperillieux/object-storage/backend/memory"
+	"github.com/justusperillieux/object-storage/cas"
+	"github.com/justusperillieux/object-storage/pack"
 )
 
 func Example() {

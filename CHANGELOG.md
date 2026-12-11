@@ -8,6 +8,14 @@ While the major version is `0`, a minor release may break the API.
 
 ## [Unreleased]
 
+### Changed
+
+- The module path is now `github.com/justusperillieux/object-storage`. Update imports
+  from `github.com/justusschock/object-storage`.
+- Requires `github.com/justusperillieux/cache` v0.2.0, `github.com/justusperillieux/concurrency` v0.2.0, `github.com/justusperillieux/distributed-coordination` v0.2.0, `github.com/justusperillieux/lifecycle` v0.2.0 and `github.com/justusperillieux/messaging` v0.2.0, their first releases at the new path.
+- The nested modules (`backend/s3`, `backend/gcs`, `backend/azure`, `backend/sftp`, `backend/http`) move to the new path in a follow-up release
+  that requires this one.
+
 ## [0.1.0] - 2026-10-18
 
 First public release.
@@ -39,5 +47,5 @@ First public release.
 
 Requires Go 1.25 or newer.
 
-[Unreleased]: https://github.com/justusschock/object-storage/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/justusschock/object-storage/releases/tag/v0.1.0
+[Unreleased]: https://github.com/justusperillieux/object-storage/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/justusperillieux/object-storage/releases/tag/v0.1.0

@@ -9,9 +9,9 @@ import (
 	"strings"
 	"testing"
 
-	lifecyclehandoff "github.com/justusschock/lifecycle/handoff"
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/memory"
+	lifecyclehandoff "github.com/justusperillieux/lifecycle/handoff"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/memory"
 )
 
 // FR-OBJ-24
