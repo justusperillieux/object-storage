@@ -12,7 +12,7 @@ import (
 	"path"
 	"strconv"
 
-	objectstore "github.com/justusschock/object-storage"
+	objectstore "github.com/justusperillieux/object-storage"
 	pkgsftp "github.com/pkg/sftp"
 )
 

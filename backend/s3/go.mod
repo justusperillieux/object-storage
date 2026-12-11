@@ -1,4 +1,4 @@
-module github.com/justusschock/object-storage/backend/s3
+module github.com/justusperillieux/object-storage/backend/s3
 
 go 1.25.0
 
@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.114.3
 	github.com/aws/smithy-go v1.28.5
 	github.com/johannesboyne/gofakes3 v1.2.0
-	github.com/justusschock/object-storage v0.1.0
+	github.com/justusperillieux/object-storage v0.2.0
 )
 
 require (

@@ -1,11 +1,11 @@
-module github.com/justusschock/object-storage/backend/gcs
+module github.com/justusperillieux/object-storage/backend/gcs
 
 go 1.25.0
 
 require (
 	cloud.google.com/go/storage v1.68.0
 	github.com/fsouza/fake-gcs-server v1.54.0
-	github.com/justusschock/object-storage v0.1.0
+	github.com/justusperillieux/object-storage v0.2.0
 	google.golang.org/api v0.287.1
 	google.golang.org/grpc v1.82.1
 )
