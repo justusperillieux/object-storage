@@ -18,6 +18,8 @@ While the major version is `0`, a minor release may break the API.
   - `distributed-coordination` v0.2.1.
   - `lifecycle` v0.2.1.
   - `messaging` v0.2.1.
+- The Azure, GCS, HTTP, S3, and SFTP backend modules require the root
+  v0.2.1 release. Each backend is tagged v0.2.1.
 
 ## [0.2.0] - 2026-12-11
 

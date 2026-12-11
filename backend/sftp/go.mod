@@ -3,7 +3,7 @@ module github.com/justusperillieux/object-storage/backend/sftp
 go 1.25.0
 
 require (
-	github.com/justusperillieux/object-storage v0.2.0
+	github.com/justusperillieux/object-storage v0.2.1
 	github.com/pkg/sftp v1.13.11
 	golang.org/x/crypto v0.55.0
 )
