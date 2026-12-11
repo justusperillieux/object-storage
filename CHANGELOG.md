@@ -13,8 +13,8 @@ While the major version is `0`, a minor release may break the API.
 - The module path is now `github.com/justusperillieux/object-storage`. Update imports
   from `github.com/justusschock/object-storage`.
 - Requires `github.com/justusperillieux/cache` v0.2.0, `github.com/justusperillieux/concurrency` v0.2.0, `github.com/justusperillieux/distributed-coordination` v0.2.0, `github.com/justusperillieux/lifecycle` v0.2.0 and `github.com/justusperillieux/messaging` v0.2.0, their first releases at the new path.
-- The nested modules (`backend/s3`, `backend/gcs`, `backend/azure`, `backend/sftp`, `backend/http`) move to the new path in a follow-up release
-  that requires this one.
+- The backend modules move too: `github.com/justusperillieux/object-storage/backend/{s3,gcs,azure,sftp,http}`,
+  released as `backend/<name>/v0.2.0` and requiring this release.
 
 ## [0.1.0] - 2026-10-18
 

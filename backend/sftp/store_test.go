@@ -15,8 +15,8 @@ import (
 	"testing"
 	"time"
 
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/sftp/sftptest"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/sftp/sftptest"
 )
 
 func TestNewValidatesArguments(t *testing.T) {

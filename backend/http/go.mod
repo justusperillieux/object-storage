@@ -1,5 +1,5 @@
-module github.com/justusschock/object-storage/backend/http
+module github.com/justusperillieux/object-storage/backend/http
 
 go 1.25.0
 
-require github.com/justusschock/object-storage v0.1.0
+require github.com/justusperillieux/object-storage v0.2.0

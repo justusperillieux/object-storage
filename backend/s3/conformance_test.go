@@ -3,8 +3,8 @@ package s3
 import (
 	"testing"
 
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/storetest"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/storetest"
 )
 
 // TestConformance runs the complete store contract, including every optional
