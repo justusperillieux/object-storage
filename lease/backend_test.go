@@ -9,12 +9,12 @@ import (
 	"testing/synctest"
 	"time"
 
-	coordination "github.com/justusschock/distributed-coordination"
-	"github.com/justusschock/distributed-coordination/conformance"
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/fs"
-	"github.com/justusschock/object-storage/backend/memory"
-	"github.com/justusschock/object-storage/lease"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	"github.com/justusperillieux/distributed-coordination/conformance"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/fs"
+	"github.com/justusperillieux/object-storage/backend/memory"
+	"github.com/justusperillieux/object-storage/lease"
 )
 
 // FR-OBJ-23

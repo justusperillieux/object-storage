@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	objectstore "github.com/justusschock/object-storage"
+	objectstore "github.com/justusperillieux/object-storage"
 )
 
 // FR-OBJ-01

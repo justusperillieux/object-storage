@@ -12,9 +12,9 @@ import (
 	"sync"
 	"testing"
 
-	objectstore "github.com/justusschock/object-storage"
-	"github.com/justusschock/object-storage/backend/memory"
-	"github.com/justusschock/object-storage/cas"
+	objectstore "github.com/justusperillieux/object-storage"
+	"github.com/justusperillieux/object-storage/backend/memory"
+	"github.com/justusperillieux/object-storage/cas"
 )
 
 // FR-OBJ-22

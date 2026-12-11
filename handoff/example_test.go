@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	lifecyclehandoff "github.com/justusschock/lifecycle/handoff"
-	"github.com/justusschock/object-storage/backend/memory"
-	"github.com/justusschock/object-storage/handoff"
+	lifecyclehandoff "github.com/justusperillieux/lifecycle/handoff"
+	"github.com/justusperillieux/object-storage/backend/memory"
+	"github.com/justusperillieux/object-storage/handoff"
 )
 
 func ExampleNewTransport() {

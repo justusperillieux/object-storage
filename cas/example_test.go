@@ -6,9 +6,9 @@ import (
 	"io"
 	"strings"
 
-	coordinationmemory "github.com/justusschock/distributed-coordination/memory"
-	"github.com/justusschock/object-storage/backend/memory"
-	"github.com/justusschock/object-storage/cas"
+	coordinationmemory "github.com/justusperillieux/distributed-coordination/memory"
+	"github.com/justusperillieux/object-storage/backend/memory"
+	"github.com/justusperillieux/object-storage/cas"
 )
 
 func ExampleNew() {

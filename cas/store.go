@@ -13,9 +13,9 @@ import (
 	"strings"
 	"time"
 
-	cache "github.com/justusschock/cache"
-	coordination "github.com/justusschock/distributed-coordination"
-	objectstore "github.com/justusschock/object-storage"
+	cache "github.com/justusperillieux/cache"
+	coordination "github.com/justusperillieux/distributed-coordination"
+	objectstore "github.com/justusperillieux/object-storage"
 )
 
 const leaseTTL = time.Minute

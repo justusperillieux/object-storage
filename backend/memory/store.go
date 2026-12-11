@@ -16,7 +16,7 @@ import (
 	"sync"
 	"time"
 
-	objectstore "github.com/justusschock/object-storage"
+	objectstore "github.com/justusperillieux/object-storage"
 )
 
 type record struct {
