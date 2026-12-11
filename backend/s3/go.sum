@@ -42,8 +42,8 @@ github.com/davecgh/go-spew v1.1.0 h1:ZDRjVQ15GmhC3fiQ8ni8+OwkZQO4DARzQgrnXU1Liz8
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
 github.com/johannesboyne/gofakes3 v1.2.0 h1:I9VEzPWvvAUAGzDlhYFoZjF0AXMlkcEyZlmBwiI6Oms=
 github.com/johannesboyne/gofakes3 v1.2.0/go.mod h1:UHhRZRod9rENGFrUWTYnQHZqlNgSmjOq8DaD/ATQYRM=
-github.com/justusperillieux/object-storage v0.2.0 h1:Kbzp/2AAREa5Vgp84vBSbshAPq0Ugml6/XuGl8/UUHw=
-github.com/justusperillieux/object-storage v0.2.0/go.mod h1:pToRdLiAXnk4lk/PrxDhxNJAB0I33hCTQqDGYu2pXTE=
+github.com/justusperillieux/object-storage v0.2.1 h1:gVmxx+KCTtxuTkBS62H1E3YFDU1Whe2CdXBP85JCIXI=
+github.com/justusperillieux/object-storage v0.2.1/go.mod h1:2s3bK5o24c4mt1tmrX6qOBaSvfqZBVQ35LbNIhoMfEY=
 github.com/pmezard/go-difflib v1.0.0 h1:4DBwDE0NGyQoBHbLQYPwSUPoCMWR5BEzIk/f1lZbAQM=
 github.com/pmezard/go-difflib v1.0.0/go.mod h1:iKH77koFhYxTK1pcRnkKkqfTogsbg7gZNVY4sRDYZ/4=
 github.com/ryszard/goskiplist v0.0.0-20150312221310-2dfbae5fcf46 h1:GHRpF1pTW19a8tTFrMLUcfWwyC0pnifVo2ClaLq+hP8=
